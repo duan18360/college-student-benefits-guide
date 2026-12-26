@@ -1,6 +1,6 @@
-# 发布前清单（PUBLISHING-CHECKLIST）
+# 发布与维护清单（PUBLISHING-CHECKLIST）
 
-状态：**已创建私有 GitHub 仓库并推送待核验版本（main 分支 429860b），尚未对外公开。** 已完成项打 `[x]`；发布前需要维护者完成或确认的项打 `[ ]`。
+状态：**已于 2026-12-26 设为 public（GitHub 公开仓库）**；官方政策逐条核验等事项仍未完成，后续以增量提交修订。已完成项打 `[x]`；公开后仍需完成或确认的项打 `[ ]`。
 
 ## 已完成（本包）
 
@@ -12,7 +12,7 @@
 - [x] 生成 README、LICENSE、NOTICE、SOURCES、CHANGELOG、本清单。
 - [x] 扫描正文未发现真名/学校/学号/手机号/邮箱/QQ/本地路径，无批注、修订、隐藏文字、内嵌图片；17 条 URL 为官方样式域名，无短链/UTM/邀请码。
 - [x] 抽查渲染封面、目录、正文、表格页、尾页；PDF 页脚连续（正文 1–15）。
-- [x] 已创建并推送**私有** GitHub 仓库 `duan18360/college-student-benefits-guide`（默认分支 `main`，启用 Issues，待核验版本已推送）；尚未转公开。
+- [x] 已创建并推送 GitHub 仓库 `duan18360/college-student-benefits-guide`（默认分支 `main`，启用 Issues）；**2026-12-26 已由用户确认转为 public（公开）。**
 - [x] 公开署名采用 GitHub 账号 `duan18360`；仓库级 git 作者邮箱使用 GitHub noreply 地址，不使用本机配置的 QQ 邮箱。
 
 ## 发布前必须完成
@@ -20,12 +20,13 @@
 - [ ] **逐条核验政策**：按 `SOURCES.md` 打开官方页面核对其资格、额度、有效期、次数、授权范围与入口可用性；将结论/改动写入核验记录，并在 SOURCES 顶部的“最近一次逐条核验日期”填写真实日期。核验前不要在公开页面写“已核验”。
 - [ ] **核对原文引用**：确认没有直接照搬官方页面文字/表格；如有，改写为原创表述并保留事实引用，或确认引用许可。第三方内容不属于本包 CC 许可范围。
 - [x] **公开署名**：README「公开署名／维护者」与 NOTICE 的 © 署名已填为 GitHub 网名 `duan18360`；如需更换，改这两处后重新提交。
-- [x] **仓库信息**：已创建私有仓库 https://github.com/duan18360/college-student-benefits-guide 并填入 README；转为公开后确认平台将 `LICENSE` 识别为 CC BY-SA 4.0。
-- [ ] **转为公开**：完成政策核验、引用核对与最终隐私复扫后，在仓库 Settings → Danger Zone → Change visibility 从 Private 改为 Public；公开后核对 commit 作者邮箱确为 GitHub noreply、不含 QQ 邮箱或真名。
+- [x] **仓库信息**：仓库 https://github.com/duan18360/college-student-benefits-guide 已公开并填入 README；GitHub 已将 `LICENSE` 识别为 `CC-BY-SA-4.0`。
+- [x] **转为公开**：2026-12-26 经用户确认，从 Private 改为 Public；已核对 commit 作者邮箱为 GitHub noreply，不含 QQ 邮箱或真名。
+- [ ] **公开后隐私复扫**：仓库公开后再核对一次可见元数据与文件，确保没有个人邮箱、本地路径或其他敏感信息。
 - [ ] **Issue / PR 入口**：启用后可在 README 加入反馈链接；建议在 CONTRIBUTING 中写明不要上传学籍证件等隐私材料（README 已有提示）。
 - [ ] **最终隐私复扫**：核对最终 DOCX/PDF 文本与元数据（作者字段为空、无个人路径/账号）；注意 AIGC 元数据不是个人作者信息，须保留。
 - [ ] **再次渲染验收**：若发布前改动任何正文，重新导出 DOCX→PDF，更新并复核目录页码、页脚、表格分页；保留 AIGC 元数据与显式声明。
-- [ ] **发布方式**：首次公开发布建议打 tag `v1.0`；发布前确认所选平台允许中国大陆用户访问与许可标识显示。
+- [ ] **版本标记（可选）**：在 GitHub Releases 打 tag `v1.0`；已确认公开仓库显示许可标识 `CC-BY-SA-4.0`。
 
 ## 发布后维护
 

@@ -22,13 +22,13 @@
 - 你可以复制、分发、改编，但须：**署名**、**注明是否修改**、**保留许可链接**；若改编后再共享，须以 **CC BY-SA 4.0 或兼容许可**发布。
 - 该许可**不授权**文中提及的任何第三方商标、商号、标识，也不覆盖第三方网站或其政策原文。详见 [NOTICE.md](./NOTICE.md)。
 - 公开署名／维护者：**duan18360（GitHub 账号）**
-- 仓库地址：**https://github.com/duan18360/college-student-benefits-guide**（当前为**私有仓库**；政策核验完成后再转为公开）
+- 仓库地址：**https://github.com/duan18360/college-student-benefits-guide**（**已公开**，公开日期 2026-12-26；官方政策核验仍在进行）
 
 ## 重要说明
 
 1. **AIGC 标识**：原始文件由腾讯 office 生成，文件属性 `docProps/custom.xml` 中带有 `AIGC` 元数据（`Label=1`、`ContentProducer`、`ProduceID`）。本版**保留该元数据**，并在封面与「一、手册说明」中显式写明「AI 辅助整理、含 AIGC 辅助内容」。转载或再发布时请保留相关标识与说明，不要删除或篡改。
 2. **非官方性质**：本指南与文中提及的平台、公司或学校均无隶属、代理、赞助或合作关系，不含推广返利链接、邀请码或二维码。
-3. **时效性**：信息时点为 2026 年 12 月；各项政策、资格、额度、有效期与入口都可能调整。**本版尚未逐条联网核对官方政策**，发布前请按 [SOURCES.md](./SOURCES.md) 与 [PUBLISHING-CHECKLIST.md](./PUBLISHING-CHECKLIST.md) 完成核验并更新核验日期。
+3. **时效性**：信息时点为 2026 年 12 月；各项政策、资格、额度、有效期与入口都可能调整。**本版尚未逐条联网核对官方政策**；公开后仍请按 [SOURCES.md](./SOURCES.md) 与 [PUBLISHING-CHECKLIST.md](./PUBLISHING-CHECKLIST.md) 持续核验并更新核验日期。
 4. **非法律或办理承诺**：本指南仅供信息参考，不构成授权、报名、购买、资格认定或法律承诺。
 
 ## 本开源包做了什么
@@ -39,7 +39,7 @@
 - 将「通过率最高」「全国高校学生都能用」等绝对化措辞改为以官方当期说明为准，并补齐部分时效性提示（详见 [CHANGELOG.md](./CHANGELOG.md)）。
 - 输出可编辑的 DOCX 与用于阅读的 PDF，并逐页/抽查渲染确认。
 
-**还没做、发布前必须补的**：逐条核验官方政策与链接、最终隐私复扫，然后把仓库从私有转为公开。见 [PUBLISHING-CHECKLIST.md](./PUBLISHING-CHECKLIST.md)。
+**还没做、公开后要继续补的**：逐条核验官方政策与链接、确认原文引用方式；修订后更新 SOURCES 核验日期、CHANGELOG 并重新导出 PDF。见 [PUBLISHING-CHECKLIST.md](./PUBLISHING-CHECKLIST.md)。
 
 ## 如何贡献
 

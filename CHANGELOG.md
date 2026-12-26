@@ -1,6 +1,6 @@
 # 变更记录（CHANGELOG）
 
-## v1.0 · 开放内容版（2026-12-26，本地开源包；尚未对外发布）
+## v1.0 · 开放内容版（2026-12-26，GitHub 已公开）
 
 基于用户提供的原始文件 `大学生免费资源与权益使用指南（通用版）.docx`（腾讯 office 导出，原文件 2026-12-26 生成）制作。**原始文件未改动**；本版是在工作区副本上的清理和措辞审慎化版本。
 
@@ -36,9 +36,9 @@
 - `PUBLISHING-CHECKLIST.md`：发布前待办清单。
 - 本文件 `CHANGELOG.md`。
 
-### 未做 / 待发布前完成
+### 未做 / 公开后待继续完成
 
 - 未逐条联网核对各平台现行政策、额度、期限与入口可用性（`SOURCES.md` 中为待核验要点，不是已核验结论）。
 - 未对原稿文字与官方页面的相似度做比对；如原稿包含官方原文，需改写或确认引用合规后再套用 CC 许可。
-- 已填写公开署名 `duan18360`（GitHub 账号）与仓库地址 `https://github.com/duan18360/college-student-benefits-guide`；Issue 反馈链接待转为公开后启用。
-- 已创建**私有** GitHub 仓库并推送待核验版本，**尚未对外公开**；原始文件保持原样。
+- 已填写公开署名 `duan18360`（GitHub 账号）与仓库地址 `https://github.com/duan18360/college-student-benefits-guide`；仓库已启用 Issues，可作为纠错反馈入口。
+- 已推送到 GitHub 仓库 `duan18360/college-student-benefits-guide`，并于 2026-12-26 按用户指令设为 **public（已公开）**；官方政策逐条核验等事项仍未完成，继续按 `SOURCES.md` 与 `PUBLISHING-CHECKLIST.md` 跟进；原始文件保持原样。
