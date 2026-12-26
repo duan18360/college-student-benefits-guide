@@ -1,6 +1,6 @@
 # 发布前清单（PUBLISHING-CHECKLIST）
 
-状态：**已创建私有 GitHub 仓库并准备推送待核验版本，尚未对外公开。** 已完成项打 `[x]`；发布前需要维护者完成或确认的项打 `[ ]`。
+状态：**已创建私有 GitHub 仓库并推送待核验版本（main 分支 429860b），尚未对外公开。** 已完成项打 `[x]`；发布前需要维护者完成或确认的项打 `[ ]`。
 
 ## 已完成（本包）
 
@@ -12,7 +12,7 @@
 - [x] 生成 README、LICENSE、NOTICE、SOURCES、CHANGELOG、本清单。
 - [x] 扫描正文未发现真名/学校/学号/手机号/邮箱/QQ/本地路径，无批注、修订、隐藏文字、内嵌图片；17 条 URL 为官方样式域名，无短链/UTM/邀请码。
 - [x] 抽查渲染封面、目录、正文、表格页、尾页；PDF 页脚连续（正文 1–15）。
-- [x] 已创建**私有** GitHub 仓库 `duan18360/college-student-benefits-guide`（默认分支 `main`，启用 Issues）；尚未转公开。
+- [x] 已创建并推送**私有** GitHub 仓库 `duan18360/college-student-benefits-guide`（默认分支 `main`，启用 Issues，待核验版本已推送）；尚未转公开。
 - [x] 公开署名采用 GitHub 账号 `duan18360`；仓库级 git 作者邮箱使用 GitHub noreply 地址，不使用本机配置的 QQ 邮箱。
 
 ## 发布前必须完成
